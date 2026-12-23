@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learnify online learning plans" />
+  <title>Learnify | Online Learning Plans</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta property="og:image" content="https://bolt.new/static/og_default.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="screen welcome-screen is-active" id="welcome-screen" aria-labelledby="welcome-title">
+      <div class="welcome-orbit welcome-orbit-one"></div>
+      <div class="welcome-orbit welcome-orbit-two"></div>
+      <div class="welcome-content">
+        <a class="brand brand-light" href="#welcome-screen" aria-label="Learnify home">
+          <span class="brand-mark">L</span>
+          <span>Learnify</span>
+        </a>
+        <p class="eyebrow eyebrow-light">LEARN WITH PURPOSE. GROW WITH CONFIDENCE.</p>
+        <h1 id="welcome-title">WELCOME TO<br /><span>LEARNIFY</span><br />ONLINE LEARNING PLANS</h1>
+        <p class="welcome-copy">Practical courses, clear paths, and the confidence to build your next skill.</p>
+        <button class="button button-coral button-large" type="button" data-go="login-screen">
+          Explore plans
+          <span class="button-arrow" aria-hidden="true">→</span>
+        </button>
+        <div class="welcome-note">
+          <span class="note-line"></span>
+          <span>Build skills that move you forward</span>
+        </div>
+      </div>
+      <div class="welcome-visual" aria-hidden="true">
+        <div class="visual-grid"></div>
+        <div class="visual-card visual-card-back"></div>
+        <div class="visual-card visual-card-main">
+          <div class="visual-card-top"><span>LEARNIFY</span><span class="visual-dots">•••</span></div>
+          <div class="visual-chart">
+            <span class="chart-line chart-line-one"></span>
+            <span class="chart-line chart-line-two"></span>
+            <span class="chart-line chart-line-three"></span>
+          </div>
+          <div class="visual-card-bottom"><span>Learning progress</span><strong>98%</strong></div>
+        </div>
+        <div class="visual-sticker">LEARN<br />MAKE<br /><span>GROW</span></div>
+      </div>
+    </section>
+
+    <section class="screen login-screen" id="login-screen" aria-labelledby="login-title">
+      <div class="login-aside">
+        <a class="brand" href="#welcome-screen" data-go="welcome-screen" aria-label="Learnify home">
+          <span class="brand-mark">L</span>
+          <span>Learnify</span>
+        </a>
+        <div class="login-aside-copy">
+          <p class="eyebrow">YOUR NEXT SKILL STARTS HERE</p>
+          <h2>Good learning<br /><span>makes space</span><br />for big ideas.</h2>
+          <p>Sign in to compare your plans and find a course path that fits the way you want to grow.</p>
+        </div>
+      </div>
+      <div class="login-panel">
+        <button class="text-button back-button" type="button" data-go="welcome-screen">← Back to welcome</button>
+        <div class="login-form-wrap">
+          <p class="eyebrow">WELCOME BACK</p>
+          <h1 id="login-title">Sign in to<br /><span>Learnify.</span></h1>
+          <p class="form-intro">Your next learning milestone is waiting.</p>
+          <form id="login-form" novalidate>
+            <label class="field-label" for="email">Email address</label>
+            <input class="field-input" id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required />
+            <label class="field-label" for="password">Password</label>
+            <div class="password-wrap">
+              <input class="field-input" id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="4" />
+              <button class="password-toggle" id="password-toggle" type="button" aria-label="Show password">Show</button>
+            </div>
+            <p class="form-message" id="form-message" role="alert"></p>
+            <button class="button button-navy button-full" type="submit">Sign in to dashboard <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="demo-hint">Demo access: use any valid email and a password with 4 or more characters.</p>
+          <button class="text-button login-signout" id="login-signout-button" type="button">Sign out / return to welcome</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen dashboard-screen" id="dashboard-screen" aria-labelledby="dashboard-title">
+      <header class="dashboard-header">
+        <a class="brand" href="#dashboard-screen" data-go="dashboard-screen" aria-label="Learnify dashboard">
+          <span class="brand-mark">L</span>
+          <span>Learnify</span>
+        </a>
+        <nav class="dashboard-nav" aria-label="Dashboard navigation">
+          <button class="nav-link active" type="button">Plans</button>
+        </nav>
+        <button class="profile-button" type="button" id="logout-button" aria-label="Sign out">
+          <span class="profile-avatar" id="profile-avatar">L</span>
+          <span class="profile-name" id="profile-name">Learner</span>
+          <span>Sign out</span>
+        </button>
+      </header>
+
+      <div class="dashboard-content">
+        <div class="dashboard-intro">
+          <div>
+            <p class="eyebrow">YOUR PERSONAL LEARNING DESK</p>
+            <h1 id="dashboard-title">Choose a skill path that<br /><span>fits your next move.</span></h1>
+            <p class="dashboard-copy">Practice Python and Java, create with video editing, or build websites from scratch.</p>
+          </div>
+          <div class="dashboard-meta"><span class="status-dot"></span><span>Courses updated today</span></div>
+        </div>
+
+        <div class="billing-row">
+          <div class="billing-label"><strong>Billing cycle</strong><span>Save up to 20% with yearly</span></div>
+          <div class="billing-toggle" role="group" aria-label="Choose billing cycle">
+            <button class="billing-option active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+            <button class="billing-option" id="yearly" type="button" aria-pressed="false">Yearly <span class="save-pill">Save 20%</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid" id="topic-section">
+          <article class="pricing-card starter-card" data-plan="Python + Java" data-description="Programming foundations for building real applications.">
+            <div class="card-heading"><span class="plan-number">01</span><span class="plan-label">Code foundations</span></div>
+            <h2>Python + Java</h2>
+            <p class="plan-description">Learn two powerful programming languages through clear, practical lessons.</p>
+            <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="12" data-yearly="115">12</span><span class="period">/ month</span></div>
+            <ul class="feature-list">
+              <li>Python programming basics</li>
+              <li>Java programming basics</li>
+              <li>Logic and problem solving</li>
+              <li>Practice coding projects</li>
+              <li>Progress tracking</li>
+            </ul>
+            <button class="card-button button-outline plan-select-button" type="button">Choose Python + Java <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="pricing-card popular-card" data-plan="Video Editing" data-description="Creative lessons for turning ideas into polished videos.">
+            <div class="popular-badge">POPULAR <span>★</span></div>
+            <div class="card-heading"><span class="plan-number">02</span><span class="plan-label">Creative storytelling</span></div>
+            <h2>Video Editing</h2>
+            <p class="plan-description">Build confident editing skills for social content, stories, and projects.</p>
+            <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="16" data-yearly="154">16</span><span class="period">/ month</span></div>
+            <ul class="feature-list">
+              <li>Editing workflow essentials</li>
+              <li>Cutting, pacing, and transitions</li>
+              <li>Audio and visual polish</li>
+              <li>Short-form video projects</li>
+              <li>Creative feedback</li>
+            </ul>
+            <button class="card-button button-coral plan-select-button" type="button">Choose Video Editing <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="pricing-card team-card" data-plan="Website Building" data-description="Web skills for creating responsive, useful digital experiences.">
+            <div class="card-heading"><span class="plan-number">03</span><span class="plan-label">Build for the web</span></div>
+            <h2>Website Building</h2>
+            <p class="plan-description">Turn a blank page into a responsive website with practical web skills.</p>
+            <div class="price-line"><span class="currency">$</span><span class="price" data-monthly="18" data-yearly="173">18</span><span class="period">/ month</span></div>
+            <ul class="feature-list">
+              <li>HTML page structure</li>
+              <li>CSS layout and styling</li>
+              <li>JavaScript interactions</li>
+              <li>Responsive design practice</li>
+              <li>Build-and-share projects</li>
+            </ul>
+            <button class="card-button button-outline plan-select-button" type="button">Choose Website Building <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen confirmation-screen" id="confirmation-screen" aria-labelledby="confirmation-title">
+      <header class="confirmation-header">
+        <a class="brand" href="#dashboard-screen" data-go="dashboard-screen" aria-label="Learnify plans">
+          <span class="brand-mark">L</span>
+          <span>Learnify</span>
+        </a>
+        <button class="text-button" type="button" data-go="dashboard-screen">← Back to plans</button>
+      </header>
+      <div class="confirmation-content">
+        <div class="confirmation-intro">
+          <p class="eyebrow">ONE LAST STEP</p>
+          <h1 id="confirmation-title">Confirm your<br /><span>learning plan.</span></h1>
+          <p>Review your selected plan, then add your name to continue.</p>
+        </div>
+        <div class="confirmation-layout">
+          <div class="confirmation-selection" aria-live="polite">
+            <p class="eyebrow eyebrow-light">YOUR SELECTION</p>
+            <div class="confirmation-plan-top"><span id="confirmation-plan-type">LEARNING PLAN</span><span class="confirmation-check">✓</span></div>
+            <h2 id="confirmation-plan-name">Pro</h2>
+            <p id="confirmation-plan-description">All courses for learners ready to build more.</p>
+            <div class="confirmation-price-line"><span class="currency">$</span><span id="confirmation-price">19</span><span id="confirmation-period">/ month</span></div>
+            <ul class="confirmation-features" id="confirmation-features"></ul>
+          </div>
+          <div class="confirmation-form-panel">
+            <p class="eyebrow">YOUR DETAILS</p>
+            <h2>Ready to learn?</h2>
+            <p>Enter your name so we can prepare your Learnify plan.</p>
+            <form id="confirmation-form" novalidate>
+              <label class="field-label" for="learner-name">Your name</label>
+              <input class="field-input" id="learner-name" name="learnerName" type="text" autocomplete="name" placeholder="Enter your full name" required />
+              <p class="form-message" id="confirmation-message" role="alert"></p>
+              <button class="button button-navy button-full" type="submit">Confirm my plan <span aria-hidden="true">→</span></button>
+            </form>
+            <div class="confirmation-success" id="confirmation-success" aria-live="polite" hidden>
+              <span class="success-mark">✓</span>
+              <h2>You’re all set, <span id="confirmed-name">learner</span>.</h2>
+              <p>Your Learnify plan is confirmed. Keep going — your next skill is closer than you think.</p>
+              <button class="button button-coral" type="button" data-go="dashboard-screen">Return to plans</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
