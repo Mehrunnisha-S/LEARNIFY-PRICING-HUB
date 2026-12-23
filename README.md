@@ -34,7 +34,13 @@ https://learnify-pricing-hub-u4fc.bolt.host/
      
    2.Open index.html using Live Server.
 
-   3.Explore the pricing cards and switch between Monthly and Yearly plans.
+   3.open terminal and enter the below command
+
+        npm.cmd install
+
+        npm.cmd run dev
+        
+   4.Explore the pricing cards and switch between Monthly and Yearly plans.
 
 #PROJECT PURPOSE
 
