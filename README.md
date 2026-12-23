@@ -26,7 +26,7 @@ The project focuses on creating a clean user interface, responsive pricing cards
 
 #LIVE WEBSITE LINK
 
-https://learnify-pricing-hub-u4fc.bolt.host/
+https://learnify-pricing-hub.netlify.app/
 
 #HOW TO RUN THE PROJECT
 
