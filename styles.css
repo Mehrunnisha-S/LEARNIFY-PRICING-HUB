@@ -110,7 +110,7 @@ a { color: inherit; text-decoration: none; }
 .login-footer { color: var(--silver-500); font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .04em; margin: 0; }
 .login-signout { color: var(--coral-700); font-size: 11px; margin-top: 18px; }
 
-.dashboard-screen { background: var(--cream-100); display: block; }
+.dashboard-screen { background: var(--cream-100); }
 .screen.dashboard-screen.is-active { display: block; }
 .dashboard-header { align-items: center; border-bottom: 1px solid var(--silver-300); display: flex; justify-content: space-between; padding: 22px clamp(22px, 6vw, 90px); }
 .dashboard-nav { display: flex; gap: 28px; }
@@ -164,7 +164,7 @@ a { color: inherit; text-decoration: none; }
 .button-outline:hover { background: var(--navy-900); color: var(--cream-100); }
 .popular-card .button-coral { background: var(--coral-500); color: var(--aubergine-900); }
 
-.confirmation-screen { background: var(--cream-100); display: block; }
+.confirmation-screen { background: var(--cream-100); }
 .screen.confirmation-screen.is-active { display: block; }
 .confirmation-header { align-items: center; border-bottom: 1px solid var(--silver-300); display: flex; justify-content: space-between; padding: 22px clamp(22px, 6vw, 90px); }
 .confirmation-content { margin: 0 auto; max-width: 1180px; padding: 72px clamp(22px, 6vw, 90px) 60px; }
